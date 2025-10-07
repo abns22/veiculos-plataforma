@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Stripe Frontend</title>
+    <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+    <h1>Teste Stripe Frontend</h1>
+    <div id="result"></div>
+    
+    <script>
+        // Testar carregamento do Stripe
+        try {
+            const stripe = Stripe('pk_test_51S8W9yBovXXucFcUklSYFGnbzz5uo4af90gUttMaUlraEWrOVhBmoRiQKG8rdihWuaYsMb8MLuqBIJGE9PJiblZZ00Sr5X5ixv');
+            
+            document.getElementById('result').innerHTML = `
+                <p style="color: green;">✅ Stripe carregado com sucesso!</p>
+                <p>Chave: pk_test_51S8W9yBovXXucFcUklSYFGnbzz5uo4af90gUttMaUlraEWrOVhBmoRiQKG8rdihWuaYsMb8MLuqBIJGE9PJiblZZ00Sr5X5ixv</p>
+                <p>Tamanho: ${'pk_test_51S8W9yBovXXucFcUklSYFGnbzz5uo4af90gUttMaUlraEWrOVhBmoRiQKG8rdihWuaYsMb8MLuqBIJGE9PJiblZZ00Sr5X5ixv'.length}</p>
+            `;
+        } catch (error) {
+            document.getElementById('result').innerHTML = `
+                <p style="color: red;">❌ Erro ao carregar Stripe: ${error.message}</p>
+            `;
+        }
+    </script>
+</body>
+</html>

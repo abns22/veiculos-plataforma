@@ -1,0 +1,7 @@
+DATABASE_URL=mysql+pymysql://root:12031994@lF@127.0.0.1:3306/veiculos
+SECRET_KEY=dev-secret-key-change-in-production
+JWT_SECRET_KEY=jwt-secret-change-in-production
+FLASK_ENV=development
+FLASK_DEBUG=True
+
+
