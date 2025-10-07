@@ -1,7 +1,7 @@
 // Configuração do Stripe para o frontend
 export const STRIPE_CONFIG = {
     // Chave pública do Stripe (pode ser exposta no frontend)
-    publishableKey: 'pk_test_51S8W9yBovXXucFcUWAXZCO43q7jQJCiYN79sVhpmMhKLCDYzjPTp2dBA4yAizQa7Us0xaMAehz5dv6CG21IsnYGN00PFUg0GlV',
+    publishableKey: process.env.REACT_APP_STRIPE_PUBLISHABLE_KEY || 'pk_test_placeholder_key_here',
     
     // Configurações de pagamento
     currency: 'brl',

@@ -8,7 +8,7 @@ import os
 # Configurar Stripe
 try:
     import stripe
-    stripe.api_key = 'sk_test_51S8W9yBovXXucFcUklSYFGnbzz5uo4af90gUttMaUlraEWrOVhBmoRiQKG8rdihWuaYsMb8MLuqBIJGE9PJiblZZ00Sr5X5ixv'
+    stripe.api_key = os.environ.get('STRIPE_SECRET_KEY', 'sk_test_placeholder_key_here')
     STRIPE_AVAILABLE = True
     print("✅ Stripe configurado com sucesso!")
 except ImportError:
