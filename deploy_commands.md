@@ -66,7 +66,7 @@ JWT_SECRET_KEY=seu-jwt-secret-key-super-seguro-aqui
 DATABASE_URL=mysql+pymysql://username:password@host:port/veiculos
 FLASK_ENV=production
 STRIPE_PUBLISHABLE_KEY=pk_test_51S8W9yBovXXucFcUWAXZCO43q7jQJCiYN79sVhpmMhKLCDYzjPTp2dBA4yAizQa7Us0xaMAehz5dv6CG21IsnYGN00PFUg0GlV
-STRIPE_SECRET_KEY=sk_test_your_secret_key_here
+STRIPE_SECRET_KEY=sk_test_51S8W9yBovXXucFcUklSYFGnbzz5uo4af90gUttMaUlraEWrOVhBmoRiQKG8rdihWuaYsMb8MLuqBIJGE9PJiblZZ00Sr5X5ixv
 ```
 
 ## 📋 3. CONFIGURAÇÃO DO WEBHOOK STRIPE
